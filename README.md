@@ -37,3 +37,4 @@ terraform apply -auto-approve
   - Ensure the generated `id_ansible` has `0600` permission.
   - Ensure Security Group allows SSH from your machine.
   - If you run Terraform in WSL, ensure Ansible and Terraform are both run inside WSL (not mixing Windows vs WSL paths).
+# tf--w-asb
