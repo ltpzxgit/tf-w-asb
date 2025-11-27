@@ -1,0 +1,14 @@
+# Terraform things
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# SSH key
+id_ansible
+
+# Inventory dynamic
+hosts.ini
+
+# local files
+*.zip
